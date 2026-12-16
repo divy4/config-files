@@ -34,7 +34,7 @@ vim.cmd("silent! cd " .. vim.fn.fnameescape(argv_dir))
 -- Packages
 vim.pack.add({
   -- AI autocomplete
-  { src = 'https://github.com/huggingface/llm.nvim' },
+  --{ src = 'https://github.com/huggingface/llm.nvim' },
   -- Language server protocol (LSP) configs for many languages
   { src = 'https://github.com/neovim/nvim-lspconfig' },
   -- Icons for file tree
@@ -55,16 +55,20 @@ vim.pack.add({
 
 
 -- AI autocomplete
-local llm = require('llm')
+--local llm = require('llm')
 
-llm.setup({
-  backend = "ollama",
-  model = "qwen2.5-coder:7b",
-  url = "http://localhost:11434",
-  accept_keymap = "<C-Tab>",
-  dismiss_keymap = "<S-Tab>",
-  enable_suggestions_on_startup = false,
-})
+--llm.setup({
+--  backend = "ollama",
+--  model = "autocomplete:latest",
+--  url = "http://localhost:11434",
+--  request_body = {
+--    temperature = 0.2,
+--    top_p = 0.95,
+--  },
+--  accept_keymap = "<C-Tab>",
+--  dismiss_keymap = "<S-Tab>",
+--  enable_suggestions_on_startup = false,
+--})
 
 
 -- Autocomplete
